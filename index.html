@@ -13,7 +13,7 @@ select{max-width:180px}.word{font-size:42px;font-weight:650;text-align:center;ma
 .actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.primary{background:var(--sage);border-color:var(--sage);color:white;font-weight:650}.secondary{background:var(--pale)}
 .meaning{margin:16px auto 0;text-align:center;min-height:28px;font-size:16px}.meaning.hidden{display:none}
 .footer{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:12px;border-top:0;color:var(--muted);font-size:12px}
-#speak{display:block;margin:12px auto 0}button{cursor:pointer}button:focus,select:focus{outline:2px solid #a8bda9;outline-offset:2px}
+.speak-wrap{display:flex;justify-content:center;width:100%;margin-top:12px}#speak{display:inline-block;margin:0}button{cursor:pointer}button:focus,select:focus{outline:2px solid #a8bda9;outline-offset:2px}
 .note{font-size:11px;color:var(--muted);text-align:center;margin-top:10px}
 @media(max-width:380px){body{padding:8px}.card{padding:14px}.word{font-size:36px}}
 </style>
@@ -24,7 +24,7 @@ select{max-width:180px}.word{font-size:42px;font-weight:650;text-align:center;ma
  <div id="word" class="word">你好</div><div id="pinyin" class="pinyin">nǐ hǎo</div>
  <div id="meaning" class="meaning hidden" aria-live="polite"></div>
  <div class="actions"><button class="secondary" id="reveal" type="button">Revelar significado</button><button class="primary" id="next" type="button">Sortear outra</button></div>
- <button class="secondary" id="speak" type="button">Ouvir pronúncia</button>
+ <div class="speak-wrap"><button class="secondary" id="speak" type="button">Ouvir pronúncia</button></div>
  <div class="footer"><span id="levelLabel">HSK 1</span><span id="counter">300 palavras</span></div>
 </div>
 <script>
